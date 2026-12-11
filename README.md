@@ -2,7 +2,7 @@
 <h1>Quality Assurance (QA) | Test Automation</h1>
 
 <p>
-  Profissional de Qualidade de Software, com foco em automação de testes de aplicações web e APIs. Conhecimentos em Cypress, JavaScript e SQL, além de práticas de versionamento com Git. Atualmente, aprofundo meus conhecimentos em integração contínua por meio de pipelines de CI/CD. Atuo em equipes ágeis, participando desde o planejamento das Sprints até a entrega do produto..
+  Profissional de Qualidade de Software, com foco em automação de testes de aplicações web e APIs. Conhecimentos em Cypress, JavaScript e SQL, além de práticas de versionamento com Git. Atualmente, aprofundo meus conhecimentos em integração contínua por meio de pipelines de CI/CD. Atuo em equipes ágeis, participando desde o planejamento das Sprints até a entrega do produto.
 </p>
 
 <h2>Tecnologias</h2>
